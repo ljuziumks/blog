@@ -1,0 +1,17 @@
+# 루트 공통 규칙
+# 백엔드/프론트엔드 전용 규칙은 각 폴더의 .gitignore에 둔다
+# (backend/는 Spring Initializr, frontend/는 Vite가 생성)
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 환경 변수 (비밀번호, 토큰 등)
+.env
+.env.*
+!.env.example

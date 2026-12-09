@@ -38,11 +38,11 @@ velog 같은 블로그 서비스를 만들어 **실제 배포까지** 해본다.
 |---|---|---|
 | 언어 | Kotlin | 확정 |
 | 백엔드 프레임워크 | Spring Boot 4.x + Spring WebFlux, **코루틴(suspend 함수) 중심** | 확정 |
-| JDK | 21 (LTS) | 확정 |
+| JDK | 21 (LTS), Eclipse Temurin 배포판 (SDKMAN으로 설치) | 확정 |
 | 빌드 | Gradle (Kotlin DSL) | 확정 |
 | DB | MongoDB | 확정 |
 | 테스트 | JUnit 5, WebTestClient, Testcontainers(통합 테스트), MockK(단위 테스트) | 확정 |
-| 프론트엔드 | React + Vite + TypeScript (SPA) | 확정 |
+| 프론트엔드 | React + Vite + TypeScript (SPA), Node.js LTS (nvm으로 설치) | 확정 |
 | 컨테이너 | Docker, 로컬 개발환경은 Docker Compose | 확정 |
 | CI/CD | GitHub Actions | 확정 |
 | 클라우드 | AWS 또는 NCP | 배포 단계에서 결정 |

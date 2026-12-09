@@ -14,7 +14,7 @@
 
 ## Phase 0. 개발 환경
 
-### [ ] 0-1. 도구 설치와 저장소 초기화
+### [x] 0-1. 도구 설치와 저장소 초기화
 - **만드는 것**: JDK 21, Docker(WSL 통합), Node.js LTS를 설치한다. git 저장소를 초기화하고 `.gitignore`를 만든다.
 - **배우는 개념**: WSL2와 Docker Desktop의 관계, JDK 버전 관리 도구(SDKMAN), git 기본 흐름
 - **완료 조건**
